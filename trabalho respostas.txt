@@ -1,0 +1,9 @@
+Trabalho de Liza ADS 3 periodo
+Respostas das perguntas referentes ao banco noSQL MongoDB
+
+ Aluno: Victor Raphael do Carmo Lima
+
+Estrutura: No SQL as informações ficavam separadas em várias tabelas ligadas por chave estrangeira. No MongoDB várias dessas informações ficam juntas no mesmo documento, como pedido, itens e pagamento, deixando o banco mais flexível e simples de consultar.
+Recebimento de dados: Os dados são enviados em formato JSON, então várias informações podem ser recebidas em um único objeto ao invés de precisar separar em várias tabelas.
+CRUD: O MongoDB usa comandos simples, como insertOne() para cadastrar dados, find() para visualizar, updateOne() para atualizar e deleteOne() para excluir informações.
+Consultas: As pesquisas são feitas usando find() com filtros. Como muitos dados já ficam dentro do mesmo documento, as consultas acabam sendo mais rápidas e práticas em comparação ao modelo relacional.
